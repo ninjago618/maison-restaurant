@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online | Maison Restaurant</title>
+    <link rel="stylesheet" href="res.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="home.html" class="logo">MAISON<span>.</span></a>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a class="active" href="order.html">Order Online</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="reservation.html" class="nav-btn">Book a Table</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <p class="subtitle">ENJOY OUR FOOD ANYWHERE</p>
+    <h1>Order <span>Online</span></h1>
+    <p>Your favourite meals, prepared fresh and ready for you.</p>
+</section>
+
+<section class="order-section">
+
+    <div class="menu-heading">
+        <p class="subtitle">ORDER YOUR FAVOURITES</p>
+        <h2>Choose Your Meal</h2>
+    </div>
+
+    <div class="menu-grid">
+
+        <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58bd?w=700" alt="Gourmet burger">
+            <div class="menu-info">
+                <h3>Gourmet Burger</h3>
+                <p>Fresh burger with our signature sauce.</p>
+                <span class="price"></span>
+                <button class="primary-btn order-btn"
+                    data-name="Gourmet Burger" >
+                    Add to Order
+                </button>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Pizza">
+            <div class="menu-info">
+                <h3>Special Pizza</h3>
+                <p>Fresh pizza with delicious toppings.</p>
+                <span class="price">>
+                <button class="primary-btn order-btn"
+                    data-name="Special Pizza" >
+                    Add to Order
+                </button>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700" alt="Grilled steak">
+            <div class="menu-info">
+                <h3>Grilled Steak</h3>
+                <p>Our chef's signature grilled steak.</p>
+                <span class="price"></span>
+                <button class="primary-btn order-btn"
+                    data-name="Grilled Steak" >
+                    Add to Order
+                </button>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="cart-box">
+        <h2>Your Shopping Cart</h2>
+        <ul id="cartItems"></ul>
+        <h3> <span id="cartTotal">0</span></h3>
+        <button id="checkoutBtn" class="primary-btn">
+            Continue to Checkout
+        </button>
+        <p id="cartMessage"></p>
+    </div>
+
+</section>
+
+<footer>
+    <h2>MAISON<span>.</span></h2>
+    <p>Exceptional food. Beautiful moments.</p>
+    <p>© 2026 Maison Restaurant. All rights reserved.</p>
+</footer>
+
+<script src="restturant.js"></script>
+</body>
+</html>

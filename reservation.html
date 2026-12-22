@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations | Maison Restaurant</title>
+    <link rel="stylesheet" href="res.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="home.html" class="logo">MAISON<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a class="active" href="reservation.html">Reservations</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="reservation.html" class="nav-btn">Book a Table</a>
+    </nav>
+</header>
+<section class="page-banner"><p class="subtitle">YOUR TABLE AWAITS</p><h1>Make a <span>Reservation</span></h1><p>Plan your next dining experience with us.</p></section>
+<section class="reservation-section">
+    <div class="reservation-content"><p class="subtitle">BOOK YOUR EXPERIENCE</p><h2>Reserve Your Table</h2><p>Whether it is a special celebration or a casual dinner, we look forward to welcoming you.</p>
+        <form id="reservationForm">
+            <div class="form-group"><label for="guestName">Full Name</label><input type="text" id="guestName" placeholder="Your full name" required></div>
+            <div class="form-group"><label for="guestEmail">Email Address</label><input type="email" id="guestEmail" placeholder="Your email address" required></div>
+            <div class="form-group"><label for="guestPhone">Phone Number</label><input type="tel" id="guestPhone" placeholder="Your phone number" required></div>
+            <div class="form-row"><div class="form-group"><label for="bookingDate">Date</label><input type="date" id="bookingDate" required></div><div class="form-group"><label for="bookingTime">Time</label><input type="time" id="bookingTime" required></div></div>
+            <div class="form-group"><label for="guests">Number of Guests</label><select id="guests" required><option value="">Select guests</option><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7 Guests</option><option>8 Guests</option></select></div>
+            <div class="form-group"><label for="specialRequest">Special Requests</label><textarea id="specialRequest" placeholder="Any special requests?"></textarea></div>
+            <button type="submit" class="primary-btn">Request Reservation</button><p id="reservationMessage" class="form-message"></p>
+        </form>
+    </div>
+</section>
+<footer><h2>MAISON<span>.</span></h2><p>Exceptional food. Beautiful moments.</p><p>© 2026 Maison Restaurant. All rights reserved.</p></footer>
+<script src="restturant.js"></script>
+</body>
+</html>
