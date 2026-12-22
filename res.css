@@ -612,4 +612,33 @@ textarea:focus {
     padding: 25px 15px;
   }
 }
+/* Mobile navigation */
+@media (max-width: 768px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background: #222;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        padding: 20px 0;
+        z-index: 1000;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 12px 0;
+    }
+
+    nav ul li a {
+        color: white;
+        display: block;
+        padding: 10px;
+    }
+}
 }
